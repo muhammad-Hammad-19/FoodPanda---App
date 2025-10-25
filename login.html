@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login page</title>
+    <link rel="stylesheet" href="./login.css" />
+  </head>
+  <body>
+    <form onsubmit="login(event)">
+      <h1>login form</h1>
+      <div class="btn1">
+        <button id="btns1"><a href="login.html">login</a></button>
+        <button id="btns2"><a href="./signup.html">signup</a></button>
+      </div>
+      <div class="inp">
+        <input
+          type="email"
+          name="input"
+          id="login-email"
+          placeholder="Enter Email Address"
+        />
+        <input
+          type="password"
+          name="input"
+          id="login-pass"
+          placeholder="Enter Tha Password"
+        />
+      </div>
+      <a id="a1" href="./signup.html">Forget Password?</a>
+      <button id="btn2">Login</button>
+      <div class="last">
+        <span>Not a member?</span>
+        <a href="./signup.html">signup now</a>
+      </div>
+    </form>
+    <script src="./login.signup.js"></script>
+  </body>
+</html>

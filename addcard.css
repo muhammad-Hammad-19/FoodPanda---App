@@ -1,0 +1,199 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: #fff7fa;
+}
+h2 {
+  color: #d41266;
+  text-align: center;
+  margin-bottom: 20px;
+}
+.card-div {
+  display: flex;
+  align-items: center;
+  background-color: #fff3f8;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.cart-total {
+  margin-top: 20px;
+  text-align: right;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+#place-order {
+  margin-top: 20px;
+  background-color: #d41266;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 8px;
+  float: right;
+  cursor: pointer;
+}
+
+#p-m-r {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+#p-m-r > button {
+  background-color: #d41266;
+  color: white;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.qty-display {
+  min-width: 25px;
+  text-align: center;
+  font-weight: bold;
+  background: #fff;
+  padding: 6px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.remove-btn {
+  background-color: red !important;
+}
+
+#place-order:hover {
+  background-color: #a10d4a;
+}
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.nav {
+  height: 80px;
+  width: 100%;
+  background-color: #ffffff11;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 12px;
+}
+.nav > img {
+  height: 35px;
+}
+#btn > button {
+  cursor: pointer;
+  color: white;
+  background-color: rgb(212, 18, 102);
+  border: 1px solid black;
+  border-radius: 6px;
+  padding: 10px 25px;
+  font-weight: bold;
+}
+#heading {
+  text-align: center;
+  color: rgb(212, 18, 102);
+  text-decoration: underline;
+  font-size: 35px;
+  margin: 15px 0;
+  text-transform: capitalize;
+}
+#select-rest-h2 {
+  color: rgb(212, 18, 102);
+  text-decoration: underline;
+  text-align: center;
+  margin-bottom: 10px;
+  text-transform: capitalize;
+}
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 0 20px;
+}
+.restaurants_list {
+  gap: 10px;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+  width: 250px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.restaurants_list img {
+  height: 150px;
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+.restaurants_list h3 {
+  margin: 10px 0 5px;
+  color: #d41266;
+}
+.restaurants_list button {
+  margin-top: 8px;
+  padding: 8px 20px;
+  background-color: #d41266;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.restaurants_list button:hover {
+  background-color: #a10d4a;
+}
+#cart-items {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.mains {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.mains > button {
+  background-color: #d41266;
+  color: white;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+@media screen and (max-width: 550px) {
+  .menu {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+  #btn > button {
+    border: 1px solid black;
+    border-radius: 6px;
+    padding: 9px 10px;
+  }
+  .nav > img {
+    height: 26px;
+  }
+  .nav {
+    padding: 0px 13px;
+  }
+}
+@media screen and (max-width: 550px) {
+  .card-div {
+    gap: 10px;
+  }
+  #sp-1 {
+    font-size: 12px;
+  }
+}
